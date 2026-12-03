@@ -67,85 +67,103 @@ screenshots/       # bukti operasi (dipakai di README ini)
 ### 1. Persiapan database
 Tabel `teman` pada database `TIUMY` di phpMyAdmin.
 
-![Database](screenshots/01-database.png)
+<img width="1919" height="1079" alt="01" src="https://github.com/user-attachments/assets/27f0d27c-2e13-41d8-a4f0-1e1e33205ab2" />
+
 
 ### 2. Tes endpoint GET di browser/Postman
 `GET /umyTI/bacaTeman.php` mengembalikan data dalam format JSON.
 
-![GET API](screenshots/02-get-api-browser.png)
+<img width="1919" height="1079" alt="02" src="https://github.com/user-attachments/assets/f1c42e75-cb1a-446e-8678-46e46626f3f5" />
+
 
 ### 3. READ — Halaman Home (daftar siswa)
 Aplikasi memanggil GET saat dibuka dan menampilkan data dalam `LazyColumn`.
 
-![Home](screenshots/03-home-list.png)
+<img width="1919" height="1079" alt="03" src="https://github.com/user-attachments/assets/2d872943-2306-4c5f-a2a9-e06eaf4e03be" />
+
 
 ### 4. Tampilan Loading
 `StatusUiSiswa.Loading` ditampilkan saat data sedang diambil.
 
-![Loading](screenshots/04-loading.png)
+<img width="1919" height="1079" alt="04" src="https://github.com/user-attachments/assets/2766af4a-8f71-4e36-9395-5e66157847c1" />
+
 
 ### 5. Tampilan Error + tombol Retry
 Muncul bila server mati / tidak terjangkau (`StatusUiSiswa.Error`).
 
-![Error](screenshots/05-error-retry.png)
+<img width="1919" height="1079" alt="05" src="https://github.com/user-attachments/assets/9d92f77e-647e-4b0b-90c2-a4223778d0ac" />
+
 
 ### 6. CREATE — Form tambah siswa (kosong)
 Tombol **Submit** nonaktif selama ada field yang kosong (validasi di `EntryViewModel`).
 
-![Form kosong](screenshots/06-entry-kosong.png)
+<img width="1919" height="1079" alt="06" src="https://github.com/user-attachments/assets/a05a7578-1cc1-4e01-bf1b-741187ff8e7e" />
+
 
 ### 7. CREATE — Form tambah siswa (terisi)
 Setelah semua field terisi, tombol **Submit** aktif.
 
-![Form terisi](screenshots/07-entry-terisi.png)
+<img width="1919" height="1079" alt="07" src="https://github.com/user-attachments/assets/1dd88704-6e02-449d-9df7-c5ef649c308a" />
+
 
 ### 8. CREATE — Hasil POST
 Setelah Submit, data tampil di halaman Home.
 
-![Setelah tambah](screenshots/08-home-setelah-tambah.png)
+<img width="1919" height="1079" alt="08" src="https://github.com/user-attachments/assets/7948f7b1-28c5-43f3-bfc2-1312f56d0754" />
+
 
 ### 9. Bukti data masuk ke database
-![Database setelah insert](screenshots/09-database-setelah-insert.png)
+<img width="1919" height="1079" alt="Screenshot 2026-12-03 190848" src="https://github.com/user-attachments/assets/101939f0-fc7d-41be-83f8-42f4fd2dee60" />
+
+
 
 ### 10. Log request/response di Logcat
 `HttpLoggingInterceptor` menampilkan request `POST insertTM.php` dan `GET bacaTeman.php`.
 
-![Logcat](screenshots/10-logcat.png)
+<img width="1919" height="1079" alt="10" src="https://github.com/user-attachments/assets/b0f5d448-eaa6-4be7-90c7-74e9f90982f1" />
+
 
 ### 11. Tes endpoint detail di browser
 `GET /umyTI/baca1Teman.php?id=1` mengembalikan satu data siswa dalam format JSON.
 
-![GET detail API](screenshots/11-api-detail-browser.png)
+<img width="1919" height="1079" alt="11" src="https://github.com/user-attachments/assets/581aa4fc-2b75-4ab5-a365-49c0135ecc6b" />
+
 
 ### 12. READ (detail) — Halaman Detail
 Mengetuk salah satu item pada Home membuka halaman Detail (nama, alamat, telpon) beserta tombol Edit dan Hapus.
 
-![Detail](screenshots/12-detail.png)
+<img width="1919" height="1079" alt="12" src="https://github.com/user-attachments/assets/22c40674-fe25-4981-92ba-e5afa26b5055" />
+
 
 ### 13. UPDATE — Form edit
 Tombol Edit (ikon pensil) membuka form yang sudah terisi data lama dari server.
 
-![Form edit](screenshots/13-edit-form.png)
+<img width="1919" height="1079" alt="13" src="https://github.com/user-attachments/assets/9c17f0a0-0ea3-4562-ac72-b970cfe977fb" />
+
 
 ### 14. UPDATE — Hasil edit
 Setelah Submit, aplikasi kembali ke Home dan data tampil dengan nilai terbaru.
 
-![Hasil edit](screenshots/14-edit-hasil.png)
+<img width="1919" height="1079" alt="14" src="https://github.com/user-attachments/assets/089a21e5-2420-453b-b26e-3cd10a3e3092" />
+
 
 ### 15. DELETE — Dialog konfirmasi
 Tombol Hapus menampilkan dialog "Perhatian! Apakah yakin akan menghapus ini ?".
 
-![Dialog hapus](screenshots/15-hapus-dialog.png)
+<img width="1919" height="1079" alt="15" src="https://github.com/user-attachments/assets/cfeef2a7-5271-44bd-b4b9-f19dbc65d602" />
+
 
 ### 16. DELETE — Hasil hapus
 Setelah memilih **Ya**, data hilang dari daftar Home.
 
-![Hasil hapus](screenshots/16-hapus-hasil.png)
+<img width="1919" height="1079" alt="16" src="https://github.com/user-attachments/assets/fa17bf2e-38d6-41e5-8980-b9ef6be916e1" />
+
 
 ### 17. Bukti perubahan di database
 Tabel `teman` di phpMyAdmin setelah proses edit dan hapus.
 
-![Database setelah edit dan hapus](screenshots/17-database-setelah-edit-hapus.png)
+<img width="1919" height="1079" alt="Screenshot 2026-12-03 190351" src="https://github.com/user-attachments/assets/35e616af-99f1-4c69-833a-0f6d1d5542c9" />
+
 
 ---
 
