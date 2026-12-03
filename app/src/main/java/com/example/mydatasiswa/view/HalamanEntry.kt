@@ -28,7 +28,7 @@ import com.example.mydatasiswa.R
 import com.example.mydatasiswa.uicontroller.route.DestinasiEntry
 import com.example.mydatasiswa.modeldata.DetailSiswa
 import com.example.mydatasiswa.viewmodel.EntryViewModel
-import com.example.mydatasiswa.viewmodel.PenyediaViewModel
+import com.example.mydatasiswa.viewmodel.provider.PenyediaViewModel
 import com.example.mydatasiswa.modeldata.UIStateSiswa
 import kotlinx.coroutines.launch
 

@@ -37,7 +37,7 @@ import com.example.mydatasiswa.R
 import com.example.mydatasiswa.modeldata.DataSiswa
 import com.example.mydatasiswa.uicontroller.route.DestinasiHome
 import com.example.mydatasiswa.viewmodel.HomeViewModel
-import com.example.mydatasiswa.viewmodel.PenyediaViewModel
+import com.example.mydatasiswa.viewmodel.provider.PenyediaViewModel
 import com.example.mydatasiswa.viewmodel.StatusUiSiswa
 
 @OptIn(ExperimentalMaterial3Api::class)
