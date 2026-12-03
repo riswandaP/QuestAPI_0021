@@ -3,6 +3,11 @@
 Aplikasi Android **MyDataSiswa** (Kotlin + Jetpack Compose) yang mengonsumsi REST API PHP + MySQL
 menggunakan **Retrofit**. Aplikasi dapat **menampilkan daftar siswa (GET)** dan **menambah siswa (POST)**.
 
+## Ringkasan Fitur
+
+- Menampilkan daftar siswa dari server (GET) dengan status Loading / Success / Error.
+- Menambah siswa baru (POST) dengan validasi input.
+
 ## Teknologi
 
 | Bagian | Teknologi |
